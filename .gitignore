@@ -1,0 +1,14 @@
+# Build output
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# Local configuration (contains connection passwords)
+appsettings.json
+
+# Database backups and key material
+*.bak
+*.cer
+*.pvk
